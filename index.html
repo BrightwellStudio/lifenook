@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LifeNook | Brightwell Studio</title>
+<style>
+  :root {
+    --blue: #1a56db;
+    --blue-dark: #0f3a8a;
+    --blue-light: #e8f0fe;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 6%;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .logo {
+    height: 48px;
+    width: auto;
+  }
+  nav a {
+    margin-left: 1.5rem;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: var(--blue-dark); }
+  .hero {
+    text-align: center;
+    padding: 5rem 6% 4rem;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  }
+  .hero h1 {
+    font-size: 2.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    color: var(--blue-dark);
+  }
+  .hero p {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 640px;
+    margin: 0 auto 1.75rem;
+  }
+  .small { font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem; }
+  section { padding: 4rem 6%; }
+  h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--blue-dark);
+  }
+  .lead {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 2.5rem;
+    color: var(--muted);
+    font-size: 1.1rem;
+  }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .card {
+    background: var(--blue-light);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid #dbeafe;
+  }
+  .card h3 { color: var(--blue); margin-bottom: 0.5rem; font-size: 1.15rem; }
+  .waitlist {
+    background: #f8fafc;
+    text-align: center;
+  }
+  form {
+    max-width: 480px;
+    margin: 1.5rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  input {
+    padding: 0.85rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  footer {
+    text-align: center;
+    padding: 2.5rem 6%;
+    color: var(--muted);
+    font-size: 0.95rem;
+    border-top: 1px solid #e5e7eb;
+  }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2rem; }
+    nav a { display: none; }
+    header { padding: 1rem 4%; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="brightwell-logo.jpg" alt="Brightwell Studio" class="logo">
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#waitlist">Waitlist</a>
+    <a href="#waitlist" class="btn" style="padding: 0.5rem 1rem; margin-left: 1rem;">Join Waitlist</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Organize your day without the overwhelm</h1>
+  <p>LifeNook is your all-in-one organizational calendar for appointments, to-dos, study planning, and nutrition tracking. Keep everything in one simple place.</p>
+  <a href="#waitlist" class="btn">Join the Waitlist</a>
+  <p class="small">Free during early access</p>
+</section>
+
+<section>
+  <h2>One place for what actually matters</h2>
+  <p class="lead">LifeNook brings your calendar, study tools, and nutrition tracking together so you can stay organized without switching between apps.</p>
+</section>
+
+<section id="features">
+  <h2>Key Features</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Organizational Calendar</h3>
+      <p>Appointments, scheduling, and to-dos in one clear view.</p>
+    </div>
+    <div class="card">
+      <h3>Study Planning</h3>
+      <p>Organize study sessions, assignments, and review time alongside your calendar.</p>
+    </div>
+    <div class="card">
+      <h3>Nutrition Tracking</h3>
+      <p>Scan food labels to log calories, or enter them manually.</p>
+    </div>
+    <div class="card">
+      <h3>Meal Ideas</h3>
+      <p>Add food items to a list and generate healthy meal options.</p>
+    </div>
+    <div class="card">
+      <h3>Customization</h3>
+      <p>Personalize the experience to match how you like to stay organized.</p>
+    </div>
+    <div class="card">
+      <h3>Rewards & Achievements</h3>
+      <p>Unlock random stickers for your calendar or digital notebook. Track progress on an achievements page and set personal goals.</p>
+    </div>
+  </div>
+</section>
+
+<section class="waitlist" id="waitlist">
+  <h2>Get early access</h2>
+  <p class="lead">Join the waitlist to be first in line when LifeNook launches. We’ll send occasional updates and let you know as soon as it’s ready.</p>
+  <form action="#" method="post">
+    <input type="email" name="email" placeholder="Email address" required>
+    <input type="text" name="name" placeholder="Name (optional)">
+    <button type="submit" class="btn">Join Waitlist</button>
+  </form>
+  <p class="small">No spam. Unsubscribe anytime.</p>
+</section>
+
+<footer>
+  <p><strong>Brightwell Studio</strong></p>
+  <p>Simple tools that make everyday life a little easier.</p>
+  <p>Based in Mississippi</p>
+</footer>
+
+</body>
+</html>
