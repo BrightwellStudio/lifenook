@@ -133,6 +133,14 @@
     border-radius: 8px;
     font-size: 1rem;
   }
+  .feedback-embed {
+    max-width: 1100px;
+    margin: 2rem auto 0;
+    min-height: 800px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+  }
   footer {
     text-align: center;
     padding: 2.5rem 6%;
@@ -163,7 +171,7 @@
   </div>
   <nav>
     <a href="#features">Features</a>
-    <a href="https://lifenook.userjot.com" target="_blank" rel="noopener">Feedback</a>
+    <a href="#feedback">Feedback</a>
     <a href="#waitlist">Waitlist</a>
     <a href="#waitlist" class="btn" style="padding: 0.5rem 1rem; margin-left: 1rem;">Join Waitlist</a>
   </nav>
@@ -211,6 +219,12 @@
   </div>
 </section>
 
+<section id="feedback">
+  <h2>Feedback</h2>
+  <p class="lead">Have an idea or suggestion for LifeNook? Share it below.</p>
+  <div class="feedback-embed" data-userjot-embed></div>
+</section>
+
 <section class="waitlist" id="waitlist">
   <h2>Get early access</h2>
   <p class="lead">Join the waitlist to be first in line when LifeNook launches. We’ll send occasional updates and let you know as soon as it’s ready.</p>
@@ -226,8 +240,27 @@
   <p><strong>Brightwell Studio</strong></p>
   <p>Simple tools that make everyday life a little easier.</p>
   <p>Based in Mississippi</p>
-  <p style="margin-top: 1rem;"><a href="https://lifenook.userjot.com" target="_blank" rel="noopener">Share Feedback</a></p>
+  <p style="margin-top: 1rem;"><a href="#feedback">Share Feedback</a></p>
 </footer>
+
+<script>
+window.$ujq = window.$ujq || [];
+window.uj = window.uj || new Proxy({}, { get: (_, p) => (...a) => window.$ujq.push([p, ...a]) });
+document.head.appendChild(Object.assign(document.createElement('script'), {
+  src: 'https://cdn.userjot.com/sdk/v2/uj.js',
+  type: 'module',
+  async: true
+}));
+window.uj.init('cmxct5rqn0rkb0lm9q3nmkagf', {
+  widget: false,
+  onReady: () => {
+    window.uj.embed({
+      container: '[data-userjot-embed]',
+      theme: 'light'
+    });
+  }
+});
+</script>
 
 </body>
 </html>
