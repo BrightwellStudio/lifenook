@@ -35,9 +35,20 @@
     padding: 1.25rem 6%;
     border-bottom: 1px solid #e5e7eb;
   }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
   .logo {
-    height: 96px;
+    height: 72px;
     width: auto;
+  }
+  .brand-text {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--blue-dark);
+    letter-spacing: -0.01em;
   }
   nav a {
     margin-left: 1.5rem;
@@ -132,14 +143,18 @@
     .hero h1 { font-size: 2rem; }
     nav a { display: none; }
     header { padding: 1rem 4%; }
-    .logo { height: 72px; }
+    .logo { height: 56px; }
+    .brand-text { font-size: 1rem; }
   }
 </style>
 </head>
 <body>
 
 <header>
-  <img src="Standalone Logo.jpg.jpg" alt="Brightwell Studio" class="logo">
+  <div class="brand">
+    <img src="Standalone Logo.jpg.jpg" alt="Brightwell Studio" class="logo">
+    <span class="brand-text">Brightwell Studio - LifeNook</span>
+  </div>
   <nav>
     <a href="#features">Features</a>
     <a href="#waitlist">Waitlist</a>
