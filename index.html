@@ -190,6 +190,33 @@
     border-color: var(--blue);
     box-shadow: 0 0 0 3px rgba(26,86,219,0.1);
   }
+  .socials {
+    background: var(--section-bg);
+    text-align: center;
+  }
+  .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+  }
+  .social-links a {
+    display: inline-block;
+    background: #ffffff;
+    color: var(--blue-dark);
+    padding: 0.6rem 1.25rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid #e2e8f0;
+    transition: all 0.15s;
+  }
+  .social-links a:hover {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+  }
   footer {
     background: #f8fafc;
     border-top: 1px solid #e5e7eb;
@@ -299,6 +326,16 @@
       <button type="submit" class="btn">Join Waitlist</button>
     </form>
     <p class="small">No spam. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<section class="socials">
+  <div class="container">
+    <h2>Follow us</h2>
+    <p class="lead">Stay updated on LifeNook and Brightwell Studio.</p>
+    <div class="social-links">
+      <a href="https://x.com/BrightwellDev" target="_blank" rel="noopener">X / Twitter</a>
+    </div>
   </div>
 </section>
 
